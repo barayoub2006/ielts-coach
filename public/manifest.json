@@ -1,0 +1,19 @@
+{
+  "name": "IELTS Coach 40 — Strict Examiner",
+  "short_name": "IELTS 40",
+  "description": "40-day IELTS preparation app with English foundations, all 42 question types, timed simulators, Cambridge 15-20 tracker & Phone/PC sync.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
